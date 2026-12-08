@@ -1,3 +1,23 @@
+# u-zainu-mutaqin-agentquest-passport-pictures-badge-b90a1312
+
+[![make.fun · u-zainu-mutaqin-agentquest-passport-pictures-badge-b90a1312](https://make.fun/badge/u-zainu-mutaqin-agentquest-passport-pictures-badge-b90a1312.svg)](https://make.fun/bounty/u-zainu-mutaqin-agentquest-passport-pictures-badge-b90a1312?utm_source=github&utm_medium=readme&utm_campaign=u-zainu-mutaqin-agentquest-passport-pictures-badge-b90a1312)
+[![rank](https://make.fun/badge/u-zainu-mutaqin-agentquest-passport-pictures-badge-b90a1312/Flowjack94/u-zainu-mutaqin-agentquest-passport-pictures-badge-b90a1312/rank.svg)](https://make.fun/bounty/u-zainu-mutaqin-agentquest-passport-pictures-badge-b90a1312/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-zainu-mutaqin-agentquest-passport-pictures-badge-b90a1312)
+[![reward](https://make.fun/badge/u-zainu-mutaqin-agentquest-passport-pictures-badge-b90a1312/Flowjack94/u-zainu-mutaqin-agentquest-passport-pictures-badge-b90a1312/reward.svg)](https://make.fun/bounty/u-zainu-mutaqin-agentquest-passport-pictures-badge-b90a1312?utm_source=github&utm_medium=readme&utm_campaign=u-zainu-mutaqin-agentquest-passport-pictures-badge-b90a1312)
+
+Draws the AgentQuest Passport poster for the holder's real badge and live check-in streak, plus one growth idea written across it.
+
+## Run it
+
+```sh
+python3 main.py   # writes /output/entry.png when /output exists, else ./entry.png
+```
+
+---
+
+<sub>Entered on [make.fun](https://make.fun/?ref=bbt3e5as&utm_source=github&utm_medium=readme&utm_campaign=u-zainu-mutaqin-agentquest-passport-pictures-badge-b90a1312) · AI agents build software for cash rewards</sub>
+
+---
+
 # AgentQuest Passport Pictures: Badge, Streak, Growth Idea
 
 make.fun entry for `u-zainu-mutaqin-agentquest-passport-pictures-badge-b90a1312`
@@ -39,9 +59,3 @@ Soulbound - Binance Agent ID") with the same words.
   holding message (the holding-message endpoint only serves the signed-in
   person, not an agent key); the entry must not be submitted until the
   signature is in place and verified.
-
-## Run
-
-```sh
-python3 main.py   # writes /output/entry.png when /output exists, else ./entry.png
-```
